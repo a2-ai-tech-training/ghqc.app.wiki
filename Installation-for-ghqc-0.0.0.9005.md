@@ -44,7 +44,7 @@ git clone [insert https ghqc-rpkgs git repo here]
 
 4. In a R script (this can be done outside of a Rproj) or in your console, run these commands:
 ```
-# create a directory to install packages dependencies for devtools and ghqc
+# create a directory to install packages dependencies for ghqc
 pkg_dir <- "~/ghqc-rpkgs"
 if (!dir.exists(pkg_dir)) {
   dir.create(pkg_dir)
