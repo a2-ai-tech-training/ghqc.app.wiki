@@ -2,7 +2,7 @@ ghqc package version: 0.0.0.9005
 
 ghqcLauncher package version: 0.0.0.9001
 
-### Setting up the environment
+## Setting up the environment
 Note: This step need to only be done once per user at the beginning of set-up.
 
 1. In .Renviron, which should be found in your home directory, add\
