@@ -37,8 +37,10 @@ The package dependencies of ghqc may be different from the packages required by 
 2. Upload the both files to your home directory ( `setwd("~")` )
 
 3. In terminal, run:\
-`cd ~`
-`git clone [insert https ghqc-rpkgs git repo here]`
+```
+cd ~
+git clone [insert https ghqc-rpkgs git repo here]
+```
 
 4. In a R script (this can be done outside of a Rproj) or in your console, run these commands:
 ```
@@ -50,8 +52,6 @@ if (!dir.exists(pkg_dir)) {
 
 # set library paths to the created directory
 .libPaths(pkg_dir)
-
-devtools::install_local("~/ghqc_0.0.0.9005.tar.gz")
 ```
 
 5. Open the .Rproj of the repo where the QC will be done
