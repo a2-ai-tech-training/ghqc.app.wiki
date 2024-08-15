@@ -36,7 +36,7 @@ The package dependencies of ghqc may be different from the packages required by 
 
 2. Upload the both files to your home directory ( `setwd("~")` )
 
-3. In terminal, run:\
+3. In terminal, run:
 ```
 cd ~
 git clone [insert https ghqc-rpkgs git repo here]
