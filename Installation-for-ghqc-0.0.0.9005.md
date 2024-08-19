@@ -39,16 +39,13 @@ The package dependencies of ghqc may be different from the packages required by 
 3. In terminal, run:
 ```
 cd ~
-git clone [insert https ghqc-rpkgs git repo here]
+git clone https://github.com/a2-ai-tech-training/ghqc-rpkgs.git
 ```
 
 4. In a R script (this can be done outside of a Rproj) or in your console, run these commands:
 ```
 # create a directory to install packages dependencies for ghqc
 pkg_dir <- "~/ghqc-rpkgs"
-if (!dir.exists(pkg_dir)) {
-  dir.create(pkg_dir)
-}
 
 # set library paths to the created directory
 .libPaths(pkg_dir)
@@ -85,11 +82,9 @@ run_ghqc_update_app()
 Note: this will install the package dependencies into your environment 
 ```
 pkg_dir <- "~/ghqc-rpkgs"
-if (!dir.exists(pkg_dir)) {
-  stop("Directory does not exist, please follow 'Installing dependencies' before proceeding.")
-} 
 # set library paths to the created directory
 .libPaths(pkg_dir)
+
 library(ghqc)
 ghqc_report() # for user guided inputs
 ghqc_report(milestone_names = "name of milestone")
