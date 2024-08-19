@@ -46,8 +46,6 @@ git clone https://github.com/a2-ai-tech-training/ghqc-rpkgs.git
 .libPaths("~/ghqc-rpkgs")
 ```
 
-5. Open the .Rproj of the repo where the QC will be done
-
 ## Running the tools
 Note: This step needs to be done every time a user wants to use the package.
 
