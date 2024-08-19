@@ -32,7 +32,7 @@ The package dependencies of ghqc may be different from the packages required by 
 
 1. Restart R
 
-2. Upload the both files to your home directory ( `setwd("~")` )
+2. Upload the the launcher tar.gz to your home directory (`setwd("~")`)
 
 3. In terminal, run:
 ```
@@ -40,13 +40,10 @@ cd ~
 git clone https://github.com/a2-ai-tech-training/ghqc-rpkgs.git
 ```
 
-4. In a R script (this can be done outside of a Rproj) or in your console, run these commands:
+4. In your console, run:
 ```
-# create a directory to install packages dependencies for ghqc
-pkg_dir <- "~/ghqc-rpkgs"
-
-# set library paths to the created directory
-.libPaths(pkg_dir)
+# set library paths to the ghqc package dependencies directory
+.libPaths("~/ghqc-rpkgs")
 ```
 
 5. Open the .Rproj of the repo where the QC will be done
@@ -79,9 +76,8 @@ run_ghqc_update_app()
 
 Note: this will install the package dependencies into your environment 
 ```
-pkg_dir <- "~/ghqc-rpkgs"
-# set library paths to the created directory
-.libPaths(pkg_dir)
+# set library paths to the ghqc package dependencies directory
+.libPaths("~/ghqc-rpkgs")
 
 library(ghqc)
 ghqc_report() # for user guided inputs
@@ -94,14 +90,9 @@ Note: This step needs to be done every time a user receives a new package versio
 
 For each new version of the package, upload the new version in the home directory as previously done. To make sure all the dependencies and the package itself is up to date:
 ```
-pkg_dir <- "~/ghqc-rpkgs"
-if (!dir.exists(pkg_dir)) {
-  stop("Directory does not exist, please follow 'Installing dependencies' before proceeding.")
-} 
-# set library paths to the created directory
-.libPaths(pkg_dir)
-# install ghqc at the beginning of set up
-devtools::install_local("~/ghqc_{version number}.tar.gz") # update to the given version number 
+# set library paths to the ghqc package dependencies directory
+.libPaths("~/ghqc-rpkgs")
+
 # install ghqcLauncher within the project repo 
-install.packages("~/ghqcLauncher_{version number}.tar.gz", repos = NULL, type = "sourc
+install.packages("~/ghqcLauncher_{version number}.tar.gz", repos = NULL, type = "source"
 ```
