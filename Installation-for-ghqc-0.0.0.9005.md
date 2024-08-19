@@ -1,32 +1,36 @@
 ghqc package version: 0.0.0.9005
 
-ghqcLauncher package version: 0.0.0.9001
+ghqc.launcher package version: 0.0.0.9001
 
 ## Setting up the environment
 Note: This step need to only be done once per user at the beginning of set-up.
 
-1. In .Renviron, which should be found in your home directory, add\
+1. In your .Renviron, which should be found in your home directory, add:\
 `GITHUB_API_URL=https://ghe-gsk-prod.metworx.com/api/v3`
 
-2. To load in these values, either reset R session or run in the console\
+2. To load your .Renviron, either reset the R session or run in the console:\
 `readRenviron("<path to .Renviron file>")`
 
-3. Run `gitcreds::gitcreds_get()` in the terminal to check values are correctly loaded after
+3. To check that the .Renviron was loaded correctly, run in the console:\
+`gitcreds::gitcreds_get()`
 
-This should give back, if you are correctly logged into github, with some variation of\
+    -    If you are correctly logged into Github, this should give back some variation of:\
 `Logged in to <github.com> as <username on github> (<location of github configs>)`
 
-`gitcreds::gitcreds_get()$password` will display the full token and this should match what is in your .Renviron file
+    -    `gitcreds::gitcreds_get()$password` will display the full token.
 
-4. If this is a new workflow, user might have to re-set their credentials:\
+4. If this is a new workflow, you might have to re-set your credentials. In the console, run:\
 `gitcreds::gitcreds_set("https://ghe-gsk-prod.metworx.com/api/v3")`
+
+    -    Input your token when your password is requested.
+
 
 ## Installing dependencies
 Note: This step need to only be done once per user at the beginning of set-up.
 
-Download the ghqc Launcher:
+Download the ghqc launcher:
 
-[ghqcLauncher_0.0.0.9001.tar.gz](https://github.com/a2-ai-tech-training/ghqcLauncher/archive/refs/tags/v0.0.0.9001.tar.gz)
+[ghqc.launcher_0.0.0.9002.tar.gz](https://github.com/a2-ai-tech-training/ghqcLauncher/releases/download/v0.0.0.9002/ghqc.launcher_0.0.0.9002.tar.gz)
 
 The package dependencies of ghqc may be different from the packages required by a scientist to reproduce results. These commands will set up the user’s environment to download the correct package versions for ghqc upon installation and run the app using these versions:
 
@@ -51,8 +55,8 @@ Note: This step needs to be done every time a user wants to use the package.
 
 The user should be opened to the .Rproj of their QC repo at this stage.
 
-1. Install ghqcLauncher
-`install.packages("~/ghqcLauncher_0.0.0.9001.tar.gz", repos = NULL, type = "source")`
+1. Install `ghqc.launcher`:
+`install.packages("~/ghqc.launcher_0.0.0.9002.tar.gz", repos = NULL, type = "source")`
 
 2. The following are the the available functions for the package and some notes about their functionality:
 
@@ -61,7 +65,7 @@ The user should be opened to the .Rproj of their QC repo at this stage.
 - For the update app, the issues allowed for selection will grabbed at the time of opening the app (i.e., the issue/milestones must exist on github prior to opening the app)
 
 ```
-library(ghqcLauncher)
+library(ghqc.launcher)
 
 # when the author initiates a qc issue on github:
 run_ghqc_create_app()
@@ -91,6 +95,6 @@ For each new version of the package, upload the new version in the home director
 # set library paths to the ghqc package dependencies directory
 .libPaths("~/ghqc-rpkgs")
 
-# install ghqcLauncher within the project repo 
-install.packages("~/ghqcLauncher_{version number}.tar.gz", repos = NULL, type = "source"
+# install ghqc.launcher within the project repo 
+install.packages("~/ghqc.launcher_{version number}.tar.gz", repos = NULL, type = "source"
 ```
