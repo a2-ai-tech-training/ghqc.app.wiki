@@ -24,11 +24,11 @@ This should give back, if you are correctly logged into github, with some variat
 ## Installing dependencies
 Note: This step need to only be done once per user at the beginning of set-up.
 
-download the ghqc Launcher:
+Download the ghqc Launcher:
 
 [ghqcLauncher_0.0.0.9001.tar.gz](https://github.com/a2-ai-tech-training/ghqcLauncher/archive/refs/tags/v0.0.0.9001.tar.gz)
 
-The package dependencies of ghqc may be different from the packages required by a scientist to reproduce results. These commands will set up the user’s environment to download the correct package versions for ghqc upon installation and run the app using these versions. Follow these steps to install ghqc:
+The package dependencies of ghqc may be different from the packages required by a scientist to reproduce results. These commands will set up the user’s environment to download the correct package versions for ghqc upon installation and run the app using these versions:
 
 1. Restart R
 
