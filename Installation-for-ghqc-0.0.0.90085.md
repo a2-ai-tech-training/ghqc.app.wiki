@@ -17,7 +17,7 @@ Note: This step need to only be done once per user at the beginning of set-up.
 
 Download the ghqc launcher:
 
-[ghqc.launcher_0.0.0.9003.tar.gz](https://github.com/a2-ai-tech-training/ghqc.launcher/archive/refs/tags/v0.0.0.9003.tar.gz)
+[ghqc.launcher_0.0.0.9003.tar.gz](https://github.com/a2-ai-tech-training/ghqc.launcher/releases/download/v0.0.0.9003/ghqc.launcher_0.0.0.9003.tar.gz)
 
 The package dependencies of ghqc may be different from the packages required by a scientist to reproduce results. These commands will set up the user’s environment to download the correct package versions for ghqc upon installation and run the app using these versions:
 
