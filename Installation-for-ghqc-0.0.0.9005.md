@@ -6,23 +6,10 @@ ghqc.launcher package version: 0.0.0.9001
 Note: This step need to only be done once per user at the beginning of set-up.
 
 1. In your .Renviron, which should be found in your home directory, add:\
-`GITHUB_API_URL=https://ghe-gsk-prod.metworx.com/api/v3`
-
-2. To load your .Renviron, either reset the R session or run in the console:\
-`readRenviron("<path to .Renviron file>")`
-
-3. To check that the .Renviron was loaded correctly, run in the console:\
-`gitcreds::gitcreds_get()`
-
-    -    If you are correctly logged into Github, this should give back some variation of:\
-`Logged in to <github.com> as <username on github> (<location of github configs>)`
-
-    -    `gitcreds::gitcreds_get()$password` will display the full token.
-
-4. If this is a new workflow, you might have to re-set your credentials. In the console, run:\
-`gitcreds::gitcreds_set("https://ghe-gsk-prod.metworx.com/api/v3")`
-
-    -    Input your token when your password is requested.
+```
+GHQC_GITHUB_PAT= [your PAT]
+GIT_CLIENT_URL=https://github.com/A2-ai/ghqc.a2ai.git
+```
 
 
 ## Installing dependencies
@@ -72,19 +59,9 @@ run_ghqc_create_app()
 
 # when the author responds to qc comments with file/commit updates:
 run_ghqc_update_app()
-```
 
-3. When QC is finished and a pdf needs to be generated for record-keeping:
-
-Note: this will install the package dependencies into your environment 
-```
-# set library paths to the ghqc package dependencies directory
-.libPaths("~/ghqc-rpkgs")
-
-library(ghqc)
-ghqc_report() # for user guided inputs
-ghqc_report(milestone_names = "name of milestone")
-ghqc_report(milestone_names = "name of milestone", just_tables = TRUE) # for only the summary table
+# When QC is finished and a pdf needs to be generated for record-keeping:
+run_ghqc_report_app()
 ```
 
 ## Installing new versions of the package
