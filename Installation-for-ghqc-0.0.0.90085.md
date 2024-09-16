@@ -43,7 +43,7 @@ Note: This step needs to be done every time a user wants to use the package.
 The user should be opened to the .Rproj of their QC repo at this stage.
 
 1. Install `ghqc.launcher`:
-`install.packages("~/ghqc.launcher_0.0.0.9002.tar.gz", repos = NULL, type = "source")`
+`install.packages("~/ghqc.launcher_0.0.0.9003.tar.gz", repos = NULL, type = "source")`
 
 2. The following are the the available functions for the package and some notes about their functionality:
 
