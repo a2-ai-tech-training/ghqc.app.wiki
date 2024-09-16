@@ -1,4 +1,4 @@
-ghqc package version: 0.0.0.90085
+ghqc package version: 0.0.0.9009
 
 ghqc.launcher package version: 0.0.0.9003
 
