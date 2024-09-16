@@ -8,7 +8,7 @@ Note: This step need to only be done once per user at the beginning of set-up.
 1. In your .Renviron, which should be found in your home directory, add:
 
 ```
-GHQC_GITHUB_PAT= [your PAT]
+GHQC_GITHUB_PAT=<your Github PAT>
 GIT_CLIENT_URL=https://github.com/A2-ai/ghqc.a2ai.git
 ```
 
