@@ -73,9 +73,6 @@ Note: This step needs to be done every time a user receives a new package versio
 
 For each new version of the package, upload the new version in the home directory as previously done. To make sure all the dependencies and the package itself is up to date:
 ```
-# set library paths to the ghqc package dependencies directory
-.libPaths("~/ghqc-rpkgs")
-
 # install ghqc.launcher within the project repo 
 install.packages("~/ghqc.launcher_{version number}.tar.gz", repos = NULL, type = "source"
 ```
