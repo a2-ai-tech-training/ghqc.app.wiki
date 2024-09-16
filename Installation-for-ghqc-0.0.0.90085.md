@@ -5,7 +5,7 @@ ghqc.launcher package version: 0.0.0.9003
 ## Setting up the environment
 Note: This step need to only be done once per user at the beginning of set-up.
 
-1. In your .Renviron, which should be found in your home directory, add:\
+1. In your .Renviron, which should be found in your home directory, add:
 
 ```
 GHQC_GITHUB_PAT= [your PAT]
