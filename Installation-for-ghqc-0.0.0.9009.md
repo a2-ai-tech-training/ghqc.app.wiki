@@ -32,12 +32,6 @@ cd ~
 git clone https://github.com/a2-ai-tech-training/ghqc-rpkgs.git
 ```
 
-4. In your console, run:
-```
-# set library paths to the ghqc package dependencies directory
-.libPaths("~/ghqc-rpkgs")
-```
-
 ## Running the tools
 Note: This step needs to be done every time a user wants to use the package.
 
