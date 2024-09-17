@@ -9,6 +9,7 @@ Note: This step need to only be done once per user at the beginning of set-up.
 
 ```
 GHQC_GITHUB_PAT= <your Github PAT>
+GHQC_GITHUB_URL=https://github.com
 GIT_CLIENT_URL=https://github.com/A2-ai/ghqc.a2ai.git
 ```
 
