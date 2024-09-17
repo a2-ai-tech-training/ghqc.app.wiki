@@ -70,7 +70,7 @@ For each new version of the package, upload the new version in the home director
 
 1. In terminal, `git pull` the package dependencies in `~/ghqc-rpkgs`
 
+2. Reinstall ghqc.launcher within the project repo 
 ```
-# install ghqc.launcher within the project repo 
 install.packages("~/ghqc.launcher_{version number}.tar.gz", repos = NULL, type = "source"
 ```
