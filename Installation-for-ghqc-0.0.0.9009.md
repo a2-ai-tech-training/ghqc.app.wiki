@@ -67,6 +67,9 @@ run_ghqc_report_app()
 Note: This step needs to be done every time a user receives a new package version.
 
 For each new version of the package, upload the new version in the home directory as previously done. To make sure all the dependencies and the package itself is up to date:
+
+1. In terminal, `git pull` the package dependencies in `~/ghqc-rpkgs`
+
 ```
 # install ghqc.launcher within the project repo 
 install.packages("~/ghqc.launcher_{version number}.tar.gz", repos = NULL, type = "source"
