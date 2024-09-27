@@ -1,6 +1,44 @@
 ghqc package version: 0.0.0.9010
 
 ghqc.launcher package version: 0.0.0.9009
+## Creating the Storage repo
+This is a git repo that will store:
+- the desired logo
+- the set of checklists loaded by the app
+- the note prepended to every generated issue
+    - ex. something like "Note: please modify checklist items to include context as needed" in a .txt file
+
+Specifications:
+- the set of yaml checklists should be in a folder named `checklists`
+- the logo should be named `logo.png`.
+- the note should be named `note`
+
+![Screenshot 2024-09-27 at 3 15 28 PM](https://github.com/user-attachments/assets/9812f3f4-1f3a-45c9-b9d3-8bb6b006be3d)
+![Screenshot 2024-09-27 at 3 16 41 PM](https://github.com/user-attachments/assets/76c4f6d0-91d4-4230-8bd2-a282fc4edc0e)
+
+Yamls can be formatted in one of two ways:
+
+Option 1: basic
+```
+Checklist Title 1:
+- item 1
+- item 2
+```
+
+Option 2: with subheaders
+```
+Checklist Title 2:
+    Header A:
+    - item a
+    - item b
+    Header B:
+    - item c
+    - item d
+```
+
+Notes:
+- to include colons in items, wrap a line in quotes to ensure proper rendering
+- use `yaml::read_yaml()` to ensure yamls are formatted correctly
 
 ## Setting up the environment
 Note: This step need to only be done once per user at the beginning of set-up.
@@ -10,24 +48,26 @@ Note: This step need to only be done once per user at the beginning of set-up.
 ```
 GHQC_GITHUB_PAT=<your Github PAT>
 GHQC_GITHUB_URL=https://github.com
-GIT_CLIENT_URL=https://github.com/A2-ai/ghqc.a2ai.git
+GIT_CLIENT_URL=https://github.com/<org>/<repo>.git
 ```
+
+
+- replace `<your Github PAT>` with your token
+- replace `<org>` and `<repo>` respectively for the org and repo that host the custom components.
 
 
 ## Installing dependencies
 Note: This step need to only be done once per user at the beginning of set-up.
 
-Download the ghqc launcher:
-
-[ghqc.launcher_0.0.0.9003.tar.gz](https://github.com/a2-ai-tech-training/ghqc.launcher/releases/download/v0.0.0.9003/ghqc.launcher_0.0.0.9003.tar.gz)
+1. Download ghqc.launcher and ghqc
 
 The package dependencies of ghqc may be different from the packages required by a scientist to reproduce results. These commands will set up the user’s environment to download the correct package versions for ghqc upon installation and run the app using these versions:
 
-1. Restart R
+2. Restart R
 
-2. Upload the the launcher tar.gz to your home directory (`setwd("~")`)
+3. Upload the the ghqc.launcher and ghqc tar.gz to your home directory (`setwd("~")`)
 
-3. In an R script or console, run:
+4. In an R script or console, run:
 ```{r}
 # set option to get packages from the posit package manager
 options(repos = c(RSPM = "https://packagemanager.posit.co/cran/2024-07-01"))
